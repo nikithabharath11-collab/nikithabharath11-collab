@@ -2,10 +2,12 @@
 
 <img src="https://raw.githubusercontent.com/nikithabharath11-collab/nikithabharath11-collab/main/assets/hero-banner.svg" width="100%" alt="Nikitha Bharath — B.Tech CSE, VIT Vellore" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3200&pause=900&color=7DD3FC&center=true&vCenter=true&width=900&height=45&lines=B.Tech+CSE+Core+Student+%C2%B7+VIT+Vellore%3BFrontend+Development+Intern+%40+SkillFied+Mentor%3BMarketing+Data+Analyst+Intern+%40+Yuva+Intern+by+Henry+Harvin%3BCollege+Ambassador+%40+Techfest+IIT+Bombay%3BBuilding+Cloud%2C+AI+%26+Full-Stack+Systems" alt="Roles" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3200&pause=900&color=7DD3FC&center=true&vCenter=true&width=900&height=45&background=0D1117&lines=B.Tech+CSE+Core+Student+%C2%B7+VIT+Vellore%3BFrontend+Development+Intern+%40+SkillFied+Mentor%3BMarketing+Data+Analyst+Intern+%40+Yuva+Intern+by+Henry+Harvin%3BCollege+Ambassador+%40+Techfest+IIT+Bombay%3BBuilding+Cloud%2C+AI+%26+Full-Stack+Systems" alt="Roles" /></a>
 
 <a href="https://www.linkedin.com/in/nikitha-bharath-473a48276/"><img src="https://img.shields.io/badge/LinkedIn-Nikitha_Bharath-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+&nbsp;
 <img src="https://img.shields.io/badge/Location-Bengaluru_%C2%B7_Vellore%2C_India-0D1117?style=for-the-badge&logo=googlemaps&logoColor=C084FC" alt="Location" />
+&nbsp;
 <img src="https://img.shields.io/badge/University-VIT_Vellore-0D1117?style=for-the-badge&logo=academia&logoColor=818CF8" alt="VIT Vellore" />
 
 </div>

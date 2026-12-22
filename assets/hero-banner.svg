@@ -68,7 +68,6 @@
     .mono { font-family: 'JetBrains Mono', 'Consolas', 'DejaVu Sans Mono', monospace; }
     .pulse { animation: pulse 2.4s ease-in-out infinite; }
     .gridfade { animation: gridfade 8s ease-in-out infinite; }
-    .scan { animation: scan 7s linear infinite; }
     @keyframes pulse { 0%,100% { opacity: 1; r: 5px; } 50% { opacity: 0.35; r: 7px; } }
     @keyframes gridfade { 0%,100% { opacity: 0.55; } 50% { opacity: 0.9; } }
     @keyframes scan { 0% { transform: translateY(-60px); opacity: 0; } 15% { opacity: 0.5; } 85% { opacity: 0.5; } 100% { transform: translateY(320px); opacity: 0; } }
@@ -79,7 +78,6 @@
     <rect width="1200" height="300" fill="url(#grid)" class="gridfade"/>
     <rect width="1200" height="300" fill="url(#glowL)"/>
     <rect width="1200" height="300" fill="url(#glowR)"/>
-    <rect x="0" y="0" width="1200" height="46" fill="#7DD3FC" opacity="0.05" class="scan"/>
 
     <!-- orbiting geometric / neural rings on the right -->
     <g transform="translate(985 150)" filter="url(#soft)">
