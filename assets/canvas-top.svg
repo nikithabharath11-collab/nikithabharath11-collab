@@ -56,6 +56,14 @@
     <filter id="cardglow" x="-5%" y="-8%" width="110%" height="116%">
       <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#38BDF8" flood-opacity="0.14"/>
     </filter>
+    <clipPath id="avatarClip"><circle cx="0" cy="0" r="72"/></clipPath>
+    <radialGradient id="avhalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.72" stop-color="#38BDF8" stop-opacity="0.0"/><stop offset="0.86" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="0.95" stop-color="#A78BFA" stop-opacity="0.22"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="avdisc" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#03050A"/>
+    </radialGradient>
   </defs>
   <style>
     .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif; }
@@ -94,14 +102,12 @@
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/></g>
     <g><circle r="86" fill="none" stroke="#A78BFA" stroke-width="1" stroke-dasharray="14 10" opacity="0.75"/><rect x="82" y="-4" width="8" height="8" fill="#A78BFA" transform="rotate(45 86 0)"/>
       <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="20s" repeatCount="indefinite"/></g>
-    <g stroke="#38BDF8" stroke-width="0.8" opacity="0.6">
-      <line x1="0" y1="0" x2="60" y2="-30"/><line x1="0" y1="0" x2="-55" y2="-38"/><line x1="0" y1="0" x2="-48" y2="44"/><line x1="0" y1="0" x2="52" y2="40"/>
-      <line x1="60" y1="-30" x2="52" y2="40"/><line x1="-55" y1="-38" x2="-48" y2="44"/>
-    </g>
-    <g fill="#7DD3FC"><circle cx="60" cy="-30" r="3"/><circle cx="-55" cy="-38" r="3"/><circle cx="-48" cy="44" r="3"/><circle cx="52" cy="40" r="3"/></g>
-    <circle r="30" fill="url(#core)"><animate attributeName="r" values="28;32;28" dur="3.6s" repeatCount="indefinite"/></circle>
-    <circle r="30" fill="none" stroke="#F8FAFC" stroke-width="1" opacity="0.6"/>
-    <text y="6" text-anchor="middle" class="mono" font-size="20" font-weight="700" fill="#03050A" letter-spacing="1">NB</text>
+    <circle r="84" fill="url(#avhalo)"/>
+    <circle r="73" fill="url(#avdisc)"/>
+    <image href="data:image/jpeg;base64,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" x="-72" y="-72" width="144" height="144" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)" image-rendering="optimizeQuality"/>
+    <circle r="73.5" fill="none" stroke="url(#ring)" stroke-width="3.2"/>
+    <circle r="78" fill="none" stroke="#7DD3FC" stroke-width="1" opacity="0.55" stroke-dasharray="3 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/></circle>
+    <circle r="73.5" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.35"/>
   </g>
 
   <g transform="translate(70 0)">
@@ -109,13 +115,12 @@
     <text x="0" y="152" class="sans name" fill="url(#metal)" filter="url(#textglow)">NIKITHA BHARATH</text>
     <text x="0" y="152" class="sans name" fill="url(#shimmer)">NIKITHA BHARATH</text>
     <rect x="2" y="172" width="600" height="2" fill="url(#aurora)"/>
-    <text x="2" y="210" class="sans sub subglow">B.Tech CSE Core &#183; VIT Vellore  |  Cloud &#183; Full-Stack &#183; Data Analytics</text>
-    <g transform="translate(2 236)">
-      <g transform="translate(0 0)"><rect width="215" height="30" rx="15" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.8" stroke-width="1.2"/><text x="107.5" y="20" text-anchor="middle" class="sans pill" fill="#38BDF8">Bengaluru · Vellore, India</text></g>
-      <g transform="translate(227 0)"><rect width="140" height="30" rx="15" fill="#070B14" stroke="#C084FC" stroke-opacity="0.8" stroke-width="1.2"/><text x="70" y="20" text-anchor="middle" class="sans pill" fill="#C084FC">VIT Vellore '29</text></g>
-      <g transform="translate(379 0)"><rect width="215" height="30" rx="15" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.8" stroke-width="1.2"/><text x="107.5" y="20" text-anchor="middle" class="sans pill" fill="#2DD4BF">Techfest IIT Bombay CA</text></g>
+    <text x="2" y="210" class="sans sub subglow">B.Tech CSE Core &#183; VIT Vellore (2025–2029)</text>
+    <g transform="translate(2 230)">
+      <g transform="translate(0 0)"><rect width="372" height="30" rx="15" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.8" stroke-width="1.2"/><text x="186.0" y="20" text-anchor="middle" class="sans pill" fill="#38BDF8">B.Tech CSE Core · VIT Vellore (2025–2029)</text></g><g transform="translate(384 0)"><rect width="292" height="30" rx="15" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.8" stroke-width="1.2"/><text x="146.0" y="20" text-anchor="middle" class="sans pill" fill="#A78BFA">SWOC &amp; Code Social Contributor</text></g>
+      <g transform="translate(0 40)"><rect width="218" height="30" rx="15" fill="#070B14" stroke="#C084FC" stroke-opacity="0.8" stroke-width="1.2"/><text x="109.0" y="20" text-anchor="middle" class="sans pill" fill="#C084FC">Techfest IIT Bombay CA</text></g><g transform="translate(230 40)"><rect width="160" height="30" rx="15" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.8" stroke-width="1.2"/><text x="80.0" y="20" text-anchor="middle" class="sans pill" fill="#2DD4BF">Bengaluru, India</text></g>
     </g>
-    <g transform="translate(2 300)">
+    <g transform="translate(2 332)">
       <circle cx="6" cy="-4" r="10" fill="#2DD4BF" opacity="0.2"/>
       <circle cx="6" cy="-4" r="5" fill="#2DD4BF" class="pulse"/>
       <text x="24" y="0" class="mono status">OPEN TO LEARNING &#183; BUILDING &#183; COLLABORATING</text>
