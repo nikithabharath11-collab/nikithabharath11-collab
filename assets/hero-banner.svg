@@ -2,27 +2,26 @@
   <title>Nikitha Bharath</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A0E1A"/>
-      <stop offset="0.55" stop-color="#0D1117"/>
-      <stop offset="1" stop-color="#111827"/>
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.55" stop-color="#03050A"/>
+      <stop offset="1" stop-color="#000000"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#1E293B" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.2" fill="#334155"/>
+      <path d="M40 0H0V40" fill="none" stroke="#0F1A2E" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#1E3A5F"/>
     </pattern>
     <radialGradient id="glowL" cx="0.2" cy="0.5" r="0.6">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"/>
       <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowR" cx="0.85" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.32"/>
       <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#F8FAFC"/>
-      <stop offset="0.45" stop-color="#E2E8F0"/>
-      <stop offset="0.55" stop-color="#94A3B8"/>
-      <stop offset="1" stop-color="#CBD5E1"/>
+      <stop offset="0.5" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
     </linearGradient>
     <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
@@ -54,6 +53,12 @@
       <stop offset="0.4" stop-color="#38BDF8"/>
       <stop offset="1" stop-color="#4338CA"/>
     </radialGradient>
+    <filter id="textglow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feFlood flood-color="#38BDF8" flood-opacity="0.55" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
     <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -62,9 +67,9 @@
   </defs>
   <style>
     .name { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 62px; letter-spacing: 9px; }
-    .sub { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; font-size: 19px; letter-spacing: 2.5px; fill: #CBD5E1; }
+    .sub { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; font-size: 19px; letter-spacing: 2.5px; fill: #F8FAFC; }
     .tag { font-family: 'JetBrains Mono', 'Consolas', 'DejaVu Sans Mono', monospace; font-size: 13px; letter-spacing: 4px; fill: #7DD3FC; }
-    .status { font-family: 'JetBrains Mono', 'Consolas', 'DejaVu Sans Mono', monospace; font-size: 12px; letter-spacing: 2px; fill: #94A3B8; }
+    .status { font-family: 'JetBrains Mono', 'Consolas', 'DejaVu Sans Mono', monospace; font-size: 12px; letter-spacing: 2px; fill: #BAE6FD; }
     .mono { font-family: 'JetBrains Mono', 'Consolas', 'DejaVu Sans Mono', monospace; }
     .pulse { animation: pulse 2.4s ease-in-out infinite; }
     .gridfade { animation: gridfade 8s ease-in-out infinite; }
@@ -98,8 +103,8 @@
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
       </g>
       <g>
-        <circle r="86" fill="none" stroke="#818CF8" stroke-width="1" stroke-dasharray="14 10" opacity="0.7"/>
-        <rect x="82" y="-4" width="8" height="8" fill="#818CF8" transform="rotate(45 86 0)"/>
+        <circle r="86" fill="none" stroke="#A78BFA" stroke-width="1" stroke-dasharray="14 10" opacity="0.7"/>
+        <rect x="82" y="-4" width="8" height="8" fill="#A78BFA" transform="rotate(45 86 0)"/>
         <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="20s" repeatCount="indefinite"/>
       </g>
       <!-- neural nodes -->
@@ -121,7 +126,7 @@
     <!-- left text block -->
     <g transform="translate(80 0)">
       <text x="2" y="78" class="tag">&#9670; PORTFOLIO &#183; GITHUB PROFILE</text>
-      <text x="0" y="160" class="name" fill="url(#metal)">NIKITHA BHARATH</text>
+      <text x="0" y="160" class="name" fill="url(#metal)" filter="url(#textglow)">NIKITHA BHARATH</text>
       <text x="0" y="160" class="name" fill="url(#shimmer)">NIKITHA BHARATH</text>
       <rect x="2" y="182" width="560" height="2" fill="url(#aurora)"/>
       <text x="2" y="222" class="sub">B.Tech CSE &#183; VIT Vellore  |  Cloud &#183; Full-Stack &#183; Data Analytics</text>
