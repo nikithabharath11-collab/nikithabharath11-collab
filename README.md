@@ -182,12 +182,12 @@ Interactive 3D Techfest site built with Three.js for a College Ambassador task: 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nikithabharath11-collab&show_icons=true&include_all_commits=true&hide_border=true&bg_color=03050A&title_color=7DD3FC&text_color=CBD5E1&icon_color=818CF8&ring_color=38BDF8" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=nikithabharath11-collab&show_icons=true&hide_border=true&bg_color=03050A&title_color=7DD3FC&text_color=E2E8F0&icon_color=818CF8&ring_color=38BDF8" height="170" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=nikithabharath11-collab&hide_border=true&background=03050A&stroke=1F2937&ring=38BDF8&fire=818CF8&currStreakLabel=7DD3FC&sideLabels=CBD5E1&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=94A3B8" height="170" alt="GitHub streak" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikithabharath11-collab&layout=compact&langs_count=8&hide_border=true&bg_color=03050A&title_color=7DD3FC&text_color=CBD5E1" height="170" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikithabharath11-collab&layout=compact&langs_count=8&hide_border=true&bg_color=03050A&title_color=7DD3FC&text_color=E2E8F0" height="170" alt="Most used languages" />
 
 <br/><br/>
 
