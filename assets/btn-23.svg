@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296.5" height="64" viewBox="903.5 0 296.5 64" role="img" aria-label="cn-lab-files">
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0B1424" stroke-width="1"/></pattern>
+  <filter id="g" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#38BDF8" flood-opacity="0.25"/></filter></defs>
+  <rect x="0" y="0" width="1200" height="64" fill="#03050A"/>
+  <rect x="0" y="0" width="1200" height="64" fill="url(#grid)" opacity="0.7"/>
+  <g transform="translate(911.5 12)" filter="url(#g)"><rect width="156" height="40" rx="20" fill="#060912" stroke="#A78BFA" stroke-opacity="0.85" stroke-width="1.3"/><circle cx="23" cy="20" r="8.5" fill="none" stroke="#A78BFA" stroke-width="1.8"/><path d="M18 24 l2.5-4 3 2 3.5-5" stroke="#A78BFA" stroke-width="1.6" fill="none"/><text x="93" y="25.5" text-anchor="middle" font-family="'JetBrains Mono','Consolas','DejaVu Sans Mono',monospace" font-size="14" font-weight="600" letter-spacing="0.5" fill="#A78BFA">cn-lab-files</text></g>
+</svg>

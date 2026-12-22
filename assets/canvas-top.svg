@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-label="Nikitha Bharath — B.Tech CSE Core, VIT Vellore. About, experience and tech stack.">
+  <title>Nikitha Bharath</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/><stop offset="0.5" stop-color="#03050A"/><stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0B1424" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#16304F"/>
+    </pattern>
+    <radialGradient id="glowL" cx="0.15" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.22"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.88" cy="0.16" r="0.45">
+      <stop offset="0" stop-color="#C084FC" stop-opacity="0.26"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.10"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8FAFC"/><stop offset="0.5" stop-color="#E0F2FE"/><stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#7DD3FC" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="0.65" stop-color="#C084FC" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset="0.3" stop-color="#38BDF8"/>
+      <stop offset="0.6" stop-color="#A78BFA"/><stop offset="0.85" stop-color="#C084FC"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#05070D"/>
+    </linearGradient>
+    <linearGradient id="cardedge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.75"/><stop offset="0.5" stop-color="#1E293B" stop-opacity="0.6"/><stop offset="1" stop-color="#C084FC" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#E0F2FE"/><stop offset="0.4" stop-color="#38BDF8"/><stop offset="1" stop-color="#4338CA"/>
+    </radialGradient>
+    <filter id="textglow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feFlood flood-color="#38BDF8" flood-opacity="0.6" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="cardglow" x="-5%" y="-8%" width="110%" height="116%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#38BDF8" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Consolas', 'DejaVu Sans Mono', monospace; }
+    .name { font-weight: 700; font-size: 62px; letter-spacing: 9px; }
+    .sub { font-weight: 400; font-size: 19px; letter-spacing: 2.5px; fill: #F8FAFC; }
+    .tag { font-size: 13px; letter-spacing: 4px; fill: #7DD3FC; }
+    .status { font-size: 12px; letter-spacing: 2px; fill: #5EEAD4; }
+    .pill { font-size: 13px; letter-spacing: 1px; font-weight: 600; }
+    .h2 { font-size: 22px; font-weight: 700; letter-spacing: 3px; fill: #F8FAFC; }
+    .lbl { font-size: 12px; letter-spacing: 2.5px; font-weight: 700; }
+    .body { font-size: 16px; fill: #E2E8F0; }
+    .strong { font-size: 16px; font-weight: 700; fill: #F8FAFC; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .gridfade { animation: gridfade 8s ease-in-out infinite; }
+    .subglow { animation: subglow 5s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes gridfade { 0%,100% { opacity: 0.6; } 50% { opacity: 1; } }
+    @keyframes subglow { 0%,100% { fill: #F8FAFC; } 50% { fill: #BAE6FD; } }
+  </style>
+  <rect width="1200" height="880" fill="#03050A"/>
+  <rect width="1200" height="880" fill="url(#bg)"/>
+  <rect width="1200" height="880" fill="url(#grid)" class="gridfade"/>
+  <rect width="1200" height="880" fill="url(#glowL)"/>
+  <rect width="1200" height="880" fill="url(#glowR)"/>
+  <rect width="1200" height="880" fill="url(#glowB)"/>
+
+  <!-- HERO -->
+  <g transform="translate(985 160)" filter="url(#soft)">
+    <circle r="118" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 8"/>
+    <g><ellipse rx="112" ry="44" fill="none" stroke="url(#ring)" stroke-width="1.6" opacity="0.9"/><circle cx="112" r="4.5" fill="#38BDF8"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></g>
+    <g><ellipse rx="112" ry="44" fill="none" stroke="url(#ring)" stroke-width="1.4" opacity="0.75" transform="rotate(60)"/><circle cx="-112" r="4" fill="#C084FC" transform="rotate(60)"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/></g>
+    <g><ellipse rx="112" ry="44" fill="none" stroke="#CBD5E1" stroke-width="1.1" opacity="0.55" transform="rotate(120)"/><circle cx="112" r="3.5" fill="#F8FAFC" transform="rotate(120)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/></g>
+    <g><circle r="86" fill="none" stroke="#A78BFA" stroke-width="1" stroke-dasharray="14 10" opacity="0.75"/><rect x="82" y="-4" width="8" height="8" fill="#A78BFA" transform="rotate(45 86 0)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="20s" repeatCount="indefinite"/></g>
+    <g stroke="#38BDF8" stroke-width="0.8" opacity="0.6">
+      <line x1="0" y1="0" x2="60" y2="-30"/><line x1="0" y1="0" x2="-55" y2="-38"/><line x1="0" y1="0" x2="-48" y2="44"/><line x1="0" y1="0" x2="52" y2="40"/>
+      <line x1="60" y1="-30" x2="52" y2="40"/><line x1="-55" y1="-38" x2="-48" y2="44"/>
+    </g>
+    <g fill="#7DD3FC"><circle cx="60" cy="-30" r="3"/><circle cx="-55" cy="-38" r="3"/><circle cx="-48" cy="44" r="3"/><circle cx="52" cy="40" r="3"/></g>
+    <circle r="30" fill="url(#core)"><animate attributeName="r" values="28;32;28" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle r="30" fill="none" stroke="#F8FAFC" stroke-width="1" opacity="0.6"/>
+    <text y="6" text-anchor="middle" class="mono" font-size="20" font-weight="700" fill="#03050A" letter-spacing="1">NB</text>
+  </g>
+
+  <g transform="translate(70 0)">
+    <text x="2" y="72" class="mono tag">&#9670; PORTFOLIO &#183; GITHUB PROFILE</text>
+    <text x="0" y="152" class="sans name" fill="url(#metal)" filter="url(#textglow)">NIKITHA BHARATH</text>
+    <text x="0" y="152" class="sans name" fill="url(#shimmer)">NIKITHA BHARATH</text>
+    <rect x="2" y="172" width="600" height="2" fill="url(#aurora)"/>
+    <text x="2" y="210" class="sans sub subglow">B.Tech CSE Core &#183; VIT Vellore  |  Cloud &#183; Full-Stack &#183; Data Analytics</text>
+    <g transform="translate(2 236)">
+      <g transform="translate(0 0)"><rect width="215" height="30" rx="15" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.8" stroke-width="1.2"/><text x="107.5" y="20" text-anchor="middle" class="sans pill" fill="#38BDF8">Bengaluru · Vellore, India</text></g>
+      <g transform="translate(227 0)"><rect width="140" height="30" rx="15" fill="#070B14" stroke="#C084FC" stroke-opacity="0.8" stroke-width="1.2"/><text x="70" y="20" text-anchor="middle" class="sans pill" fill="#C084FC">VIT Vellore '29</text></g>
+      <g transform="translate(379 0)"><rect width="215" height="30" rx="15" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.8" stroke-width="1.2"/><text x="107.5" y="20" text-anchor="middle" class="sans pill" fill="#2DD4BF">Techfest IIT Bombay CA</text></g>
+    </g>
+    <g transform="translate(2 300)">
+      <circle cx="6" cy="-4" r="10" fill="#2DD4BF" opacity="0.2"/>
+      <circle cx="6" cy="-4" r="5" fill="#2DD4BF" class="pulse"/>
+      <text x="24" y="0" class="mono status">OPEN TO LEARNING &#183; BUILDING &#183; COLLABORATING</text>
+    </g>
+  </g>
+
+  <!-- ABOUT &amp; EXPERIENCE -->
+  <g><text x="600" y="372" text-anchor="middle" class="sans h2" filter="url(#textglow)">◈ ABOUT &amp; EXPERIENCE</text>
+  <rect x="380" y="386" width="440" height="1.5" fill="url(#aurora)"/></g>
+
+  <g filter="url(#cardglow)">
+    <rect x="50" y="410" width="540" height="230" rx="16" fill="url(#glass)" stroke="url(#cardedge)" stroke-width="1.3"/>
+    <rect x="610" y="410" width="540" height="230" rx="16" fill="url(#glass)" stroke="url(#cardedge)" stroke-width="1.3"/>
+  </g>
+  <rect x="50" y="426" width="3" height="198" rx="1.5" fill="#38BDF8" opacity="0.9"/>
+  <rect x="610" y="426" width="3" height="198" rx="1.5" fill="#C084FC" opacity="0.9"/>
+
+  <g transform="translate(78 0)">
+    <text x="0" y="446" class="mono lbl" fill="#38BDF8">EDUCATION</text>
+    <text x="0" y="472" class="sans strong">B.Tech Computer Science &amp; Engineering (Core)</text>
+    <text x="0" y="495" class="sans body">SCOPE, VIT Vellore &#183; 2025–2029</text>
+    <text x="0" y="535" class="mono lbl" fill="#2DD4BF">FOCUS AREAS</text>
+    <g transform="translate(0 548)"><rect width="185" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="92.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">Full-Stack Engineering</text></g><g transform="translate(193 548)"><rect width="148" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="74" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">AWS Cloud Systems</text></g><g transform="translate(0 582)"><rect width="214" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="107" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">Data &amp; Marketing Analytics</text></g><g transform="translate(222 582)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">AI / ML</text></g>
+  </g>
+  <g transform="translate(638 0)">
+    <text x="0" y="446" class="mono lbl" fill="#C084FC">EXPERIENCE &amp; LEADERSHIP</text>
+    <circle cx="6" cy="474" r="4" fill="#38BDF8"/>
+    <text x="22" y="480" class="sans strong">Frontend Development Intern</text>
+    <text x="22" y="502" class="sans body" fill="#CBD5E1">SkillFied Mentor</text>
+    <circle cx="6" cy="526" r="4" fill="#C084FC"/>
+    <text x="22" y="532" class="sans strong">Marketing Data Analyst Intern</text>
+    <text x="22" y="554" class="sans body" fill="#CBD5E1">Yuva Intern by Henry Harvin</text>
+    <circle cx="6" cy="578" r="4" fill="#2DD4BF"/>
+    <text x="22" y="584" class="sans strong">College Ambassador</text>
+    <text x="22" y="606" class="sans body" fill="#CBD5E1">Techfest IIT Bombay</text>
+  </g>
+
+  <!-- TECH STACK -->
+  <g><text x="600" y="694" text-anchor="middle" class="sans h2" filter="url(#textglow)">◈ TECH STACK</text>
+  <rect x="380" y="708" width="440" height="1.5" fill="url(#aurora)"/></g>
+  <text x="70" y="744" class="mono lbl" fill="#38BDF8">LANGUAGES</text><g transform="translate(290 726)"><rect width="66" height="26" rx="13" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="33" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#38BDF8">Python</text></g><g transform="translate(364 726)"><rect width="52" height="26" rx="13" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="26" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#38BDF8">Java</text></g><g transform="translate(424 726)"><rect width="96" height="26" rx="13" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="48" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#38BDF8">JavaScript</text></g><g transform="translate(528 726)"><rect width="96" height="26" rx="13" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="48" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#38BDF8">TypeScript</text></g><g transform="translate(632 726)"><rect width="44" height="26" rx="13" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="22" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#38BDF8">SQL</text></g><g transform="translate(684 726)"><rect width="59" height="26" rx="13" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="29.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#38BDF8">HTML5</text></g><g transform="translate(751 726)"><rect width="52" height="26" rx="13" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="26" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#38BDF8">CSS3</text></g>
+  <text x="70" y="774" class="mono lbl" fill="#7DD3FC">FRONTEND &amp; UI</text><g transform="translate(290 756)"><rect width="59" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="29.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">React</text></g><g transform="translate(357 756)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">Next.js</text></g><g transform="translate(439 756)"><rect width="52" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="26" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">Vite</text></g><g transform="translate(499 756)"><rect width="111" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="55.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">Tailwind CSS</text></g><g transform="translate(618 756)"><rect width="81" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="40.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">Three.js</text></g><g transform="translate(707 756)"><rect width="118" height="26" rx="13" fill="#070B14" stroke="#7DD3FC" stroke-opacity="0.7"/><text x="59" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">Framer Motion</text></g>
+  <text x="70" y="804" class="mono lbl" fill="#A78BFA">BACKEND &amp; DATABASES</text><g transform="translate(290 786)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#A78BFA">Node.js</text></g><g transform="translate(372 786)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#A78BFA">Express</text></g><g transform="translate(454 786)"><rect width="59" height="26" rx="13" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="29.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#A78BFA">Flask</text></g><g transform="translate(521 786)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#A78BFA">MongoDB</text></g><g transform="translate(603 786)"><rect width="59" height="26" rx="13" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="29.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#A78BFA">MySQL</text></g><g transform="translate(670 786)"><rect width="66" height="26" rx="13" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="33" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#A78BFA">JavaFX</text></g><g transform="translate(744 786)"><rect width="52" height="26" rx="13" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="26" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#A78BFA">JDBC</text></g>
+  <text x="70" y="834" class="mono lbl" fill="#C084FC">CLOUD &amp; DATA</text><g transform="translate(290 816)"><rect width="44" height="26" rx="13" fill="#070B14" stroke="#C084FC" stroke-opacity="0.7"/><text x="22" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#C084FC">AWS</text></g><g transform="translate(342 816)"><rect width="96" height="26" rx="13" fill="#070B14" stroke="#C084FC" stroke-opacity="0.7"/><text x="48" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#C084FC">AWS Lambda</text></g><g transform="translate(446 816)"><rect width="66" height="26" rx="13" fill="#070B14" stroke="#C084FC" stroke-opacity="0.7"/><text x="33" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#C084FC">DuckDB</text></g><g transform="translate(520 816)"><rect width="66" height="26" rx="13" fill="#070B14" stroke="#C084FC" stroke-opacity="0.7"/><text x="33" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#C084FC">Pandas</text></g><g transform="translate(594 816)"><rect width="59" height="26" rx="13" fill="#070B14" stroke="#C084FC" stroke-opacity="0.7"/><text x="29.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#C084FC">NumPy</text></g><g transform="translate(661 816)"><rect width="111" height="26" rx="13" fill="#070B14" stroke="#C084FC" stroke-opacity="0.7"/><text x="55.5" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#C084FC">scikit-learn</text></g><g transform="translate(780 816)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#C084FC" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#C084FC">Jupyter</text></g>
+  <text x="70" y="864" class="mono lbl" fill="#2DD4BF">TOOLS &amp; PLATFORMS</text><g transform="translate(290 846)"><rect width="44" height="26" rx="13" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="22" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#2DD4BF">Git</text></g><g transform="translate(342 846)"><rect width="66" height="26" rx="13" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="33" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#2DD4BF">GitHub</text></g><g transform="translate(416 846)"><rect width="66" height="26" rx="13" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="33" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#2DD4BF">Vercel</text></g><g transform="translate(490 846)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#2DD4BF">Netlify</text></g><g transform="translate(572 846)"><rect width="66" height="26" rx="13" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="33" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#2DD4BF">Render</text></g><g transform="translate(646 846)"><rect width="74" height="26" rx="13" fill="#070B14" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="37" y="17.5" text-anchor="middle" class="mono" font-size="12" fill="#2DD4BF">VS Code</text></g>
+</svg>

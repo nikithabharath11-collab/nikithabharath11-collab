@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Thank you for visiting — Nikitha Bharath">
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#03050A"/><stop offset="0.15" stop-color="#03050A" stop-opacity="0"/><stop offset="0.85" stop-color="#03050A" stop-opacity="0"/><stop offset="1" stop-color="#03050A"/></linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#BAE6FD"/><stop offset="0.5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C4B5FD"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0B1424" stroke-width="1"/></pattern>
+    <filter id="tg" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .close { font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif; font-size: 19px; letter-spacing: 4px; font-weight: 700; }
+    .small { font-family: 'JetBrains Mono', 'Consolas', 'DejaVu Sans Mono', monospace; font-size: 11px; letter-spacing: 3px; fill: #CBD5E1; }
+  </style>
+  <rect width="1200" height="120" fill="#03050A"/>
+  <rect width="1200" height="120" fill="url(#grid)" opacity="0.7"/>
+  <g fill="none">
+    <path d="M-1200 86 Q -1050 64 -900 86 T -600 86 T -300 86 T 0 86 T 300 86 T 600 86 T 900 86 T 1200 86 T 1500 86" stroke="url(#w1)" stroke-width="1.8" opacity="0.9"><animateTransform attributeName="transform" type="translate" from="0 0" to="600 0" dur="9s" repeatCount="indefinite"/></path>
+    <path d="M-1200 96 Q -1050 112 -900 96 T -600 96 T -300 96 T 0 96 T 300 96 T 600 96 T 900 96 T 1200 96 T 1500 96" stroke="#A78BFA" stroke-width="1.2" opacity="0.6"><animateTransform attributeName="transform" type="translate" from="600 0" to="0 0" dur="12s" repeatCount="indefinite"/></path>
+    <path d="M-1200 104 Q -1050 94 -900 104 T -600 104 T -300 104 T 0 104 T 300 104 T 600 104 T 900 104 T 1200 104 T 1500 104" stroke="#7DD3FC" stroke-width="1" opacity="0.3"><animateTransform attributeName="transform" type="translate" from="0 0" to="600 0" dur="16s" repeatCount="indefinite"/></path>
+  </g>
+  <rect width="1200" height="120" fill="url(#fade)"/>
+  <text x="600" y="44" text-anchor="middle" class="close" fill="url(#txt)" filter="url(#tg)">THANK YOU FOR VISITING</text>
+  <text x="600" y="68" text-anchor="middle" class="small">NIKITHA BHARATH &#183; B.TECH CSE CORE &#183; VIT VELLORE</text>
+</svg>
